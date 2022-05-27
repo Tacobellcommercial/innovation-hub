@@ -32,7 +32,7 @@ app.use(express.static("public"));
 app.set("view engine", "ejs");
 app.use(bodyParser.urlencoded({extended: true}));
 
-mongoose.connect("mongodb+srv://admin-nuqz:" + password.env.USER_PASSWORD + "@cluster0.s6ujjkp.mongodb.net/?retryWrites=true&w=majority");
+mongoose.connect("mongodb+srv://admin-nuqz:" + process.env.USER_PASSWORD + "@cluster0.s6ujjkp.mongodb.net/?retryWrites=true&w=majority");
 
 const userSchema = new mongoose.Schema({
   name: String,
