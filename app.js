@@ -55,7 +55,7 @@ const blogSchema = new mongoose.Schema({
 const Blog = new mongoose.model("Blog", blogSchema);
 
 const User = new mongoose.model("User", userSchema);
-console.log("${clientID}");
+console.log(${clientID});
 passport.use(new GoogleStrategy({
       clientID: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET,
