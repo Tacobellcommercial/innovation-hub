@@ -59,7 +59,8 @@ passport.use(new GoogleStrategy({
       clientID: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET,
       callbackURL: "/auth/google/authorize",
-      scope: ["profile", "email"]
+      scope: ["profile", "email"],
+      proxy: true
     }, (accessToken, refreshToken, profile, cb)=>{
       User.find({googleId: profile.id}, (err, results)=>{
         if (err){return cb(err)};
