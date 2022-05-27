@@ -1,0 +1,14 @@
+<%- include("header") -%>
+<div class="login">
+    <h1 class="header">Login with Google</h1>
+    <h2 class="sub-header">By checking the box below:</h2>
+    <p class="disclaimer">You give access to your credentials on Google to
+        be displayed on stories you make</p>
+    <form class="login-form" action="/login" method="post">
+      <input type="checkbox" name="checkbox">
+      <h1>I understand</h1>
+    </form>
+    <a class="google-link hidden" href="/auth/google">Continue with Google</a>
+</div>
+<script src="/index.js"></script>
+<%- include("footer") -%>

@@ -1,0 +1,12 @@
+<%- include("header") -%>
+
+    <h1 class="post-header"><%=data.name%></h1>
+    <a  href="/users/<%=data.googleId%>" class="post-author"><%=data.authorFirst%> <%=data.authorLast%><a>
+    <h2 class="post-likes">Likes: <%=data.likes%></h2>
+    <form class="post-like-form" action="/like" method="post">
+      <button type="submit" name="status" value="<%=status%>"></button>
+      <input type="hidden" name="blogObject" value="<%=data._id%>">
+    </form>
+    <p class="post-content"><%=data.content%></p>
+
+<%- include("footer") -%>

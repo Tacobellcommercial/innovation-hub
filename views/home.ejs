@@ -1,0 +1,45 @@
+<%- include("header") -%>
+
+  <div class="home-intro">
+    <h1 class="header">Innovation Hub</h1>
+    <hr>
+    <h1 class="sub-header">A different approach to the world's problems</h1>
+    <a href="/write">Start Writing</a>
+    <a href="/about">About</a>
+    <p>See posts written down below!</p>
+  </div>
+
+  <div class="blog-post-section">
+      <h1 class="header">Blog Posts</h1>
+
+      <div class=blog-posts>
+          <% blogList.forEach((element)=>{%>
+              <h1 class="blog-header"><%=element.name%></h1>
+              <p class="blog-content"><%=element.cutDownContent%></p>
+              <a  class="blog-link" href="/posts/<%=element._id%>">Read More</a>
+          <%})%>
+      </div>
+
+      <div class="page-selector">
+          <h1 class="header">Select a certain page</h1>
+
+          <form class="" action="/home" method="post">
+            <input type="number" name="page_num" onwheel="this.blur()">
+            <button type="submit" name="submit">Go</button>
+            <h1 class="last-page-header">1-<%=last_page%></h1>
+          </form>
+      </div>
+  </div>
+
+  <div class="hottest-post-section">
+    <h1 class="header"><%=title%></h1>
+    <div class="top-5">
+       <% top.forEach((element)=>{%>
+            <h1><%=element.name%></h1>
+            <p><%=element.cutDownContent%></p>
+            <a href="/posts/<%=element._id%>">Read More</a>
+        <%})%>
+    </div>
+  </div>
+
+<%- include("footer") -%>

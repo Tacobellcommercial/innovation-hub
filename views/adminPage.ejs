@@ -1,0 +1,11 @@
+<%- include("header") -%>
+
+  <h1 class="admin-header">Admin Page</h1>
+  <% allBlogs.forEach((element)=>{%>
+    <h1 class="admin-blog-title"><%=element.name%></h1>
+    <p class="admin-blog-cutContent"><%=element.cutDownContent%></p>
+    <a class="admin-link" href="/posts/<%=element._id%>">Link</a>
+    <a class="admin-link" href="/delete/<%=element._id%>">Delete</a>
+  <%})%>
+
+<%- include ("footer") -%>

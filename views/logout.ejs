@@ -1,0 +1,20 @@
+<%- include("header") -%>
+
+  <div class="logout">
+    <h1 class="header">Account Manager</h1>
+    <h1 class="sub-header first">Your posts</h1>
+    <div class="blog-list">
+      <% blogList.forEach((element)=>{ %>
+        <h1><%=element.name%></h1>
+        <p><%=element.cutDownContent%></p>
+        <a href="/posts/<%=element._id%>">Link</a>
+        <a href="/delete/<%=element._id%>" class="delete-link">Delete Post</a>
+      <% }) %>
+    </div>
+
+    <h1 class="sub-header .last">You are currently logged in.</h1>
+    <h2 class="sub-paragraph">Logout below to log out of your account.</h2>
+    <a class="logout-link" href="/logout">Logout</a>
+  </div>
+
+<%- include("footer") -%>

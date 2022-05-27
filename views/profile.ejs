@@ -1,0 +1,14 @@
+<%- include("header") -%>
+
+    <h1 class="profile-header">User Profile</h1>
+    <h1 class="profile-name"><%=profile.name%> <%=profile.lastName%></h1>
+
+    <h1 class="profile-header-two">Blog Posts</h1>
+    <div class="blog-list-user">
+      <% profile.blogs.forEach((element)=>{ %>
+        <h1 class="user-"><%=element.name%></h1>
+        <p><%=element.cutDownContent%></p>
+        <a href="#">Read More</a>
+      <%})%>
+    </div>
+<%- include("footer") -%>
