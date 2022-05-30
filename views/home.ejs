@@ -9,6 +9,19 @@
     <p>See posts written down below!</p>
   </div>
 
+  <div class="hottest-post-section">
+    <h1 class="header"><%=title%></h1>
+    <div class="top-5">
+       <% top.forEach((element)=>{%>
+         <div class="hottest-post-container">
+           <h1><%=element.name%></h1>
+           <p><%=element.cutDownContent%></p>
+           <a href="/posts/<%=element._id%>">Read More</a>
+          </div>
+        <%})%>
+    </div>
+  </div>
+
   <div class="blog-post-section">
       <h1 class="header">Blog Posts</h1>
 
@@ -31,15 +44,6 @@
       </div>
   </div>
 
-  <div class="hottest-post-section">
-    <h1 class="header"><%=title%></h1>
-    <div class="top-5">
-       <% top.forEach((element)=>{%>
-            <h1><%=element.name%></h1>
-            <p><%=element.cutDownContent%></p>
-            <a href="/posts/<%=element._id%>">Read More</a>
-        <%})%>
-    </div>
-  </div>
+
 
 <%- include("footer") -%>
