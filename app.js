@@ -58,7 +58,7 @@ const User = new mongoose.model("User", userSchema);
 passport.use(new GoogleStrategy({
       clientID: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET,
-      callbackURL: "https://innovative-hub.fly.dev/auth/google/authorize",
+      callbackURL: "https://innovation-hub.onrender.com/auth/google/authorize",
       scope: ["profile", "email"],
       proxy: true
     }, (accessToken, refreshToken, profile, cb)=>{
