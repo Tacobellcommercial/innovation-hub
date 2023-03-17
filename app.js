@@ -32,7 +32,7 @@ app.use(express.static("public"));
 app.set("view engine", "ejs");
 app.use(bodyParser.urlencoded({extended: true}));
 
-mongoose.connect("mongodb+srv://Nuqz:" + process.env.MONGO_PASSWORD + "@cluster0.87hm5lv.mongodb.net/?retryWrites=true&w=majority")
+mongoose.connect("mongodb+srv://tacobellcommercial:" + process.env.MONGO_PASSWORD + "@cluster0.6c9d500.mongodb.net/?retryWrites=true&w=majority")
 
 const userSchema = new mongoose.Schema({
   name: String,
@@ -58,7 +58,7 @@ const User = new mongoose.model("User", userSchema);
 passport.use(new GoogleStrategy({
       clientID: process.env.CLIENT_ID,
       clientSecret: process.env.CLIENT_SECRET,
-      callbackURL: "https://innovative-hub.herokuapp.com/auth/google/authorize",
+      callbackURL: "https://innovative-hub.fly.dev/auth/google/authorize",
       scope: ["profile", "email"],
       proxy: true
     }, (accessToken, refreshToken, profile, cb)=>{
