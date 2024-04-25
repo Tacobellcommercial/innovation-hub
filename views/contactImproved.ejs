@@ -1,0 +1,10 @@
+<%- include("header")-%>
+<h1 class="contact-header">Want to get in touch?</h1>
+<form action="/contact" method="post" class="contact-improved">
+  <h1 class="header">Your name</h1>
+  <input placeholder="Name..." name="fullName"/>
+  <h1 class="header">Queries</h1>
+  <textarea name="content" rows="8" cols="80" placeholder="Write your queries"></textarea>
+  <button  class="submit-button" type="submit" name="submit">Submit</button>
+</form>
+<%- include ("footer") -%>

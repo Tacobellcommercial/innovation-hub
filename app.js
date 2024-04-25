@@ -52,6 +52,14 @@ const blogSchema = new mongoose.Schema({
   cutDownContent: String
 })
 
+/*REMOVE*/ /*REMOVE*/ /*REMOVE*/ /*REMOVE*/
+const contactSchema = new mongoose.Schema({
+  name: String,
+  content: String
+})
+
+const Contact = new mongoose.model("Contact", contactSchema);
+
 const Blog = new mongoose.model("Blog", blogSchema);
 
 const User = new mongoose.model("User", userSchema);
@@ -335,12 +343,28 @@ app.get("/delete/:topic", (req, res)=>{
   }
 });
 
+/*REMOVE*/ /*REMOVE*/ /*REMOVE*/ /*REMOVE*/
 app.get("/contact", (req, res)=>{
-  res.render("contact");
+  res.render("contactImproved");
 });
 
+/*REMOVE*/ /*REMOVE*/ /*REMOVE*/ /*REMOVE*/
+/*REMOVE*/ /*REMOVE*/ /*REMOVE*/ /*REMOVE*/
+app.post("/contact", (req, res)=>{
+  contactObject = new Contact({
+    name: req.body.fullName,
+    content: req.body.content
+  })
+
+  contactObject.save(err=>{
+    if (err) return err;
+    res.redirect("/home");
+  })
+})
+
+/*REMOVE*/ /*REMOVE*/ /*REMOVE*/ /*REMOVE*/
 app.get("/about", (req, res)=>{
-  res.render("about");
+  res.render("aboutImproved");
 });
 
 

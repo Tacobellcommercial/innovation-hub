@@ -6,6 +6,32 @@ body{
   display: none;
 }
 
+/*
+contactImproved
+*/
+
+.contact-improved{
+  text-align: center;
+}
+
+.contact-improved .header{
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-size: 2vw;
+
+}
+
+.contact-improved input{
+  font-family: "Roboto", sans-serif;
+}
+
+.contact-improved button{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1vw;
+}
+
 /*NAV BAR SECTION*/
 
 .nav-bar{
